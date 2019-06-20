@@ -1,13 +1,13 @@
 ## SmartCerv Server Technology Stack
-OpenMRS - Provides patient level information
-Apache NIFI - 
+* OpenMRS - Provides patient level information
+* Apache NIFI - 
 
-Installation
-Installing Postgres
-Installing 
+## Server Installation
 
-Mobile Application
-Connecting the mobile application. 
+* Installing Postgres
+* Installing 
+
+## Mobile Application
 Download the latest apk from ....
 
-Development and Github model
+## Development and Github model
