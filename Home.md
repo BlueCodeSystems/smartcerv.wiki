@@ -1,6 +1,5 @@
 # Welcome to the SmartCerv Wiki!
-
-![SmartCerv Logo](C:\Users\Tobsmak\Documents\BlueCode\Project Documents\SmartCerv\Phase 4 - deployment\cervical_icon.jpg)
+![SmartCerv logo](https://drive.google.com/drive/u/2/folders/1m_Y9MvCmZLQyD5USHgSbCw6QWq6wc_0-)
 ## Background
 In Zambia, the Cervical Cancer incidence rate (58 per 100, 000) is the 4th highest in the world. On top of that, the country’s HIV-prevalence rates are among the highest in the world with 12.3 percent of adults between the ages of 15-59, living with the virus. Researchers have also found that HIV positive women may be over times more likely to develop cervical cancer because of their compromised immune system. 
 
@@ -27,17 +26,18 @@ SmartCerv has so far been deployed at 86 Cervical Cancer Screening centers acros
 SmartCerv was officially launched on 8th August, 2019 by the **Ministry of Health Permanent Secretary (PS)** - in charge of technical services, **Dr. Kennedy Malama** when he officiated at the 2019 two - day National Cancer and Palliative Care Conference, which was held at the National Institute of Public Administration (NIPA) Conference Hall, in Lusaka, Zambia.
 
 # SmartCerv Architecture
-![SmartCerv Architecture](C:\Users\Tobsmak\Documents\BlueCode\Project Documents\SmartCerv\Phase 4 - deployment\Picture1.jpg)
+
+![SmartCerv Architecture](https://drive.google.com/drive/u/2/folders/1m_Y9MvCmZLQyD5USHgSbCw6QWq6wc_0-)
 
 ## Technology
 SmartCerv is an open source distributed system based on a Client-Server architecture. The client consists of an android application and the server consists of a group of microservices. OpenMRS is an open source medical records system that is part of the server side architecture. The Android client application is designed to be used at facility level. The server side is used as a logical central store and processing unit for patient information. Data transmission is encrypted on both ends (Client and Server). Integrated with open source visualization and reporting platforms.
 
 ## Components
-**Android client application** - An android application used by providers to record patient observations
-**OpenMRS** - Medical record system used as a primary store for patient information and user management
-**Middleware** - A group of microservices used to process requests from the client application to OpenMRS
-**Superset** - Data visualization platform, will produce charts
-**DHIS2** - Reporting platform with automated data ingestion
+* **Android client application** - An android application used by providers to record patient observations
+* **OpenMRS** - Medical record system used as a primary store for patient information and user management
+* **Middleware** - A group of microservices used to process requests from the client application to OpenMRS
+* **Superset** - Data visualization platform, will produce charts
+* **DHIS2** - Reporting platform with automated data ingestion
 
 
 
